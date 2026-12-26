@@ -1,6 +1,6 @@
 ---
 title: "StartupWidget"
-date: "2023-08-16"
+date: "2026-08-16"
 cover: "cover.png"
 tags: ["Software", "Windows", "C-Sharp"]
 ---
