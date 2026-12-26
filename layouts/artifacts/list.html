@@ -1,0 +1,46 @@
+{{ define "main" }}
+  {{ with .Content }}
+    <div class="index-content">
+      {{ . }}
+    </div>
+  {{ end }}
+
+  <div class="artifacts-grid">
+    {{ range .Pages }}
+      {{ $page := . }}
+      {{ $cover := "" }}
+      {{ if .Params.cover }}
+        {{ $res := .Resources.GetMatch .Params.cover }}
+        {{ if $res }}
+          {{ $cover = $res.RelPermalink }}
+        {{ else }}
+          {{ $cover = .Params.cover | absURL }}
+        {{ end }}
+      {{ else }}
+        {{ $auto := .Resources.GetMatch "*cover*" }}
+        {{ if $auto }}
+          {{ $cover = $auto.RelPermalink }}
+        {{ end }}
+      {{ end }}
+
+      <a class="artifact-card" href="{{ .Permalink }}">
+        {{ if $cover }}
+          <img class="artifact-thumb" src="{{ $cover }}" alt="{{ .Title }}" loading="lazy" />
+        {{ else }}
+          <div class="artifact-thumb-empty">NO IMAGE</div>
+        {{ end }}
+
+        <h2 class="artifact-title">{{ .Title | markdownify }}</h2>
+
+        <div class="artifact-meta">
+          {{ if .Date }}
+            <span>{{ .Date.Format "2006-01-02" }}</span>
+          {{ end }}
+          {{ range .Params.tags }}
+            <span>#{{ . }}</span>
+          {{ end }}
+        </div>
+      </a>
+    {{ end }}
+  </div>
+{{ end }}
