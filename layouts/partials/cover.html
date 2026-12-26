@@ -1,0 +1,35 @@
+{{- $ctx := . -}}
+{{- $isCoverCaptionEnabled := false -}}
+{{- if reflect.IsMap . -}}
+  {{- $ctx = .ctx -}}
+  {{- $isCoverCaptionEnabled = default false .isCoverCaptionEnabled -}}
+{{- end -}}
+
+{{- $cover := false -}}
+{{- $autoCover := default false $ctx.Site.Params.autoCover -}}
+
+{{- if index $ctx.Params "cover" -}}
+  {{- $res := $ctx.Resources.GetMatch $ctx.Params.cover -}}
+  {{- if $res -}}
+    {{- $cover = $res.RelPermalink -}}
+  {{- else -}}
+    {{- $cover = absURL $ctx.Params.cover -}}
+  {{- end -}}
+{{- else if $autoCover -}}
+  {{- $res := $ctx.Resources.GetMatch "*cover*" -}}
+  {{- if $res -}}
+    {{- $cover = $res.RelPermalink -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if $cover -}}
+  <figure class="post-cover-wrapper">
+    <img src="{{ $cover }}"
+      class="post-cover"
+      alt="{{ $ctx.Title | plainify | default " " }}"
+      title="{{ $ctx.Params.coverCredit | plainify | default "Cover Image" }}" />
+    {{- if and $ctx.Params.coverCaption $isCoverCaptionEnabled -}}
+      <figcaption class="post-cover-caption">{{ $ctx.Params.coverCaption | markdownify }}</figcaption>
+    {{- end -}}
+  </figure>
+{{- end -}}

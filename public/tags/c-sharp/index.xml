@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>C-Sharp on Niko Musubine's web site</title><link>https://nikomusubine.github.io/tags/c-sharp/</link><description>Recent content in C-Sharp on Niko Musubine's web site</description><generator>Hugo -- gohugo.io</generator><language>ja-JP</language><lastBuildDate>Wed, 16 Aug 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://nikomusubine.github.io/tags/c-sharp/index.xml" rel="self" type="application/rss+xml"/><item><title>StartupWidget</title><link>https://nikomusubine.github.io/artifacts/startupwidget/</link><pubDate>Wed, 16 Aug 2023 00:00:00 +0000</pubDate><guid>https://nikomusubine.github.io/artifacts/startupwidget/</guid><description>&lt;h1 id="ダウンロード"&gt;ダウンロード&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://github.com/nikomusubine/StartupWidget"&gt;Download&lt;/a&gt;&lt;/p&gt;
+&lt;h1 id="概要"&gt;概要&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;Windowsのデスクトップを非表示にしてすっきりさせてたい！だけどスタートメニューを使うのが嫌だ！&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;そんなあなたにStartupWidget！&lt;/strong&gt;&lt;/p&gt;
+&lt;h3 id="主な機能"&gt;主な機能&lt;/h3&gt;
+&lt;h4 id="デスクトップウィジェット"&gt;デスクトップウィジェット&lt;/h4&gt;
+&lt;p&gt;表示非表示切り替え可能なウィジェットをここに！ショートカットキーでいつでも呼び出し！&lt;/p&gt;
+&lt;h4 id="アプリランチャー"&gt;アプリランチャー&lt;/h4&gt;
+&lt;p&gt;登録すれば&lt;strong&gt;それっきり！&lt;/strong&gt; いつでも簡単アプリを起動！
+ドラッグ&amp;amp;ドロップでカンタン追加。管理者権限や引数も自由自在！&lt;/p&gt;
+&lt;h4 id="カスタマイズ"&gt;カスタマイズ&lt;/h4&gt;
+&lt;p&gt;使いやすいウィジェットに画像をはめてあなたオリジナルのアレンジを！
+テーマカラーもあなた好みに変更可能です&lt;/p&gt;
+&lt;h4 id="多言語対応"&gt;多言語対応&lt;/h4&gt;
+&lt;p&gt;英語と日本語に対応しています。&lt;/p&gt;
+&lt;h3 id="前作-workhubforwindowsからの変更点"&gt;前作 WorkhubForWindowsからの変更点&lt;/h3&gt;
+&lt;p&gt;StartupWidgetは以前作成したアプリ「WorkhubForWindows」をベースに、ゼロから開発しなおしました。大きな変更は以下の通りです:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;.NET 10へのランタイム変更&lt;/li&gt;
+&lt;li&gt;WPFへの完全移行&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="動作環境"&gt;動作環境&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Windows 10 以降&lt;/li&gt;
+&lt;li&gt;.NET 10.0&lt;/li&gt;
+&lt;/ul&gt;</description><content>&lt;h1 id="ダウンロード"&gt;ダウンロード&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://github.com/nikomusubine/StartupWidget"&gt;Download&lt;/a&gt;&lt;/p&gt;
+&lt;h1 id="概要"&gt;概要&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;Windowsのデスクトップを非表示にしてすっきりさせてたい！だけどスタートメニューを使うのが嫌だ！&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;そんなあなたにStartupWidget！&lt;/strong&gt;&lt;/p&gt;
+&lt;h3 id="主な機能"&gt;主な機能&lt;/h3&gt;
+&lt;h4 id="デスクトップウィジェット"&gt;デスクトップウィジェット&lt;/h4&gt;
+&lt;p&gt;表示非表示切り替え可能なウィジェットをここに！ショートカットキーでいつでも呼び出し！&lt;/p&gt;
+&lt;h4 id="アプリランチャー"&gt;アプリランチャー&lt;/h4&gt;
+&lt;p&gt;登録すれば&lt;strong&gt;それっきり！&lt;/strong&gt; いつでも簡単アプリを起動！
+ドラッグ&amp;amp;ドロップでカンタン追加。管理者権限や引数も自由自在！&lt;/p&gt;
+&lt;h4 id="カスタマイズ"&gt;カスタマイズ&lt;/h4&gt;
+&lt;p&gt;使いやすいウィジェットに画像をはめてあなたオリジナルのアレンジを！
+テーマカラーもあなた好みに変更可能です&lt;/p&gt;
+&lt;h4 id="多言語対応"&gt;多言語対応&lt;/h4&gt;
+&lt;p&gt;英語と日本語に対応しています。&lt;/p&gt;
+&lt;h3 id="前作-workhubforwindowsからの変更点"&gt;前作 WorkhubForWindowsからの変更点&lt;/h3&gt;
+&lt;p&gt;StartupWidgetは以前作成したアプリ「WorkhubForWindows」をベースに、ゼロから開発しなおしました。大きな変更は以下の通りです:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;.NET 10へのランタイム変更&lt;/li&gt;
+&lt;li&gt;WPFへの完全移行&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="動作環境"&gt;動作環境&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Windows 10 以降&lt;/li&gt;
+&lt;li&gt;.NET 10.0&lt;/li&gt;
+&lt;/ul&gt;</content></item></channel></rss>

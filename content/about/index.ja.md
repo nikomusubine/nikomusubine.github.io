@@ -1,9 +1,6 @@
 ---
-label: about
-icon:
-order: 1
+title: about
 ---
-# about
 
 ## 結音 ニコ
 
@@ -23,5 +20,9 @@ L\*tlinkやL\*nktreeなどを使わずGitHubでWebページを公開すること
 2023年7月 きゃんばす氏のコンピ「ディレクトリ」に参加。「Leopard Plant」が収録される。
 
 2023年8月 The VOCALOID Collectionに「いつか『ただいま』って言うから」を投稿。活動休止を発表。
+
+2025年8月 The VOCALOID Collectionに「ただいま」を投稿
+
+2026年4月 ニコニコ超会議でアルバム「旅行記」を販売
 
 とりあえず曲を聴いてください

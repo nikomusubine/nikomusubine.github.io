@@ -1,0 +1,36 @@
+baseURL = 'https://nikomusubine.github.io/'
+defaultContentLanguage = 'ja'
+locale = 'ja-JP'
+title = '''Niko Musubine's web site'''
+theme = 're-terminal'
+
+
+[params.cta]
+  enabled = true
+  text = "Hello, World"
+
+
+[languages]
+  [languages.ja]
+    languageName = '日本語'
+    languageCode = 'ja'
+    weight = 1
+  [languages.ja.params.logo]
+    logoText = "home"
+    logohomelink = "/"
+  [[languages.ja.menu.main]]
+    identifier = "about"
+    name = "about"
+    url = "/about/"
+    weight = 1
+  [[languages.ja.menu.main]]
+    identifier = "artifacts"
+    name = "artifacts"
+    url = "/artifacts/"
+    weight = 2
+
+
+
+[params]
+  copyright = "Copyright 2026 Niko Musubine all rights reserved"
+  autoCover = true
