@@ -1,6 +1,6 @@
 ---
 title: "いつか「ただいま」って言うから"
-date: "2023-08-07"
+date: "2023-08-04"
 cover: "cover.png"
 tags: ["Music", "初音ミク"]
 ---
